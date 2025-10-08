@@ -26,7 +26,7 @@ const Generator = () => {
     setQrCodeImage(null);
 
     try {
-      const response = await fetch('http://localhost:8080/api/qr/generate', {
+      const response = await fetch('https://qr-code-project-backend-1.onrender.com/', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
